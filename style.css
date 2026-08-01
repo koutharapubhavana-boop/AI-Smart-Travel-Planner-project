@@ -1,0 +1,27 @@
+.main-title{
+    font-size:45px;
+    color:#0066cc;
+    text-align:center;
+    font-weight:bold;
+    }
+
+.sub-title{
+    text-align:center;
+    color:gray;
+    font-size:20px;
+}
+
+.stButton>button{
+    background:#0077ff;
+    color:white;
+    border-radius:12px;
+    height:50px;
+    width:100%;
+    font-size:18px;
+}
+
+.result{
+    background:#F4F9FF;
+    padding:20px;
+    border-radius:10px;
+}
